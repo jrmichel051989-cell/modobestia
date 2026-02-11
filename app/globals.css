@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 5% 6%;
+    --foreground: 0 0% 95%;
+    --card: 0 5% 9%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 5% 9%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 0 80% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 4% 14%;
+    --secondary-foreground: 0 0% 90%;
+    --muted: 0 3% 14%;
+    --muted-foreground: 0 5% 55%;
+    --accent: 15 90% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 5% 18%;
+    --input: 0 5% 18%;
+    --ring: 0 80% 45%;
+    --chart-1: 0 80% 45%;
+    --chart-2: 0 60% 55%;
+    --chart-3: 15 70% 50%;
+    --chart-4: 350 65% 50%;
+    --chart-5: 20 80% 55%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 5% 8%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 0 80% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 5% 14%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 0 5% 18%;
+    --sidebar-ring: 0 80% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background-image: url('/images/bg-banner.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+}
